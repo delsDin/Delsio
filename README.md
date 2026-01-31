@@ -1,6 +1,7 @@
 <p align="center">
   <img src="Docs/DelsIo.png" alt="BioFlux Logo" width="200">
 </p>
+
 <p align="center">
   DelsIO - Programme d'Analyse de Portefeuille
 </p>
@@ -579,7 +580,7 @@ Pour obtenir une licence ou des informations commerciales :
 <b>Dels Dinla Marcel</b>
 </p>
 <p align="center" style="color : #00ccff">
-Data Scientist et IA en Licence 1 à l'Institut de Formation et de Recherche en Informatique (IFRI Bénin)
+Data Scientist && IA en Licence à l'Institut de Formation et de Recherche en Informatique (IFRI Bénin)
 </p>
 
 ## 📧 Support
