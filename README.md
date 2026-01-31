@@ -1,20 +1,18 @@
 <p align="center">
   <img src="Docs/DelsIo.png" alt="BioFlux Logo" width="200">
 </p>
-
-<p align="center">
-  DelsIO - Programme d'Analyse de Portefeuille
-</p>
+<h1 align="center">DelsIO - Programme d'Analyse de Portefeuille</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.8%2B-blue?style=for-the-badge&logo=python" alt="Python">
-  <img src="https://img.shields.io/badge/Streamlit-1.28%2B-FF4B4B?style=for-the-badge&logo=streamlit" alt="Streamlit">
-  <img src="https://img.shields.io/badge/Finance-Quantitative-009688?style=for-the-badge" alt="Finance">
+  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License">
   <img src="https://img.shields.io/badge/Security-RSA--2048-red?style=for-the-badge" alt="Security">
+  <img src="https://img.shields.io/badge/Finance-Quantitative-009688?style=for-the-badge" alt="Finance">
+  <img src="https://img.shields.io/badge/Streamlit-1.28%2B-FF4B4B?style=for-the-badge&logo=streamlit" alt="Streamlit">
 </p>
 
 <p align="justify">
-  <strong> Un programme professionnel d'analyse quantitative de portefeuilles financiers, conçue pour les investisseurs particuliers et professionnels. L'application permet de construire, analyser et optimiser des portefeuilles multi-actifs avec une interface intuitive et des calculs financiers avancés.</strong>
+  <strong> Un programme professionnel d'analyse quantitative de portefeuilles financiers, conçu pour les investisseurs particuliers et professionnels. Le programme permet de construire, analyser et optimiser des portefeuilles multi-actifs avec une interface intuitive et des calculs financiers avancés.</strong>
 </p>
 
 ---
