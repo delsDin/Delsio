@@ -578,7 +578,7 @@ Pour obtenir une licence ou des informations commerciales :
 <b>Dels Dinla Marcel</b>
 </p>
 <p align="center" style="color : #00ccff">
-Data Scientist && IA en Licence à l'Institut de Formation et de Recherche en Informatique (IFRI Bénin)
+Data Scientist & IA. En Licence à l'Institut de Formation et de Recherche en Informatique (IFRI Bénin)
 </p>
 
 ## 📧 Support
